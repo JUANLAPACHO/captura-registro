@@ -1,0 +1,22 @@
+{
+  "name": "SheetConfig",
+  "type": "object",
+  "properties": {
+    "spreadsheet_id": {
+      "type": "string"
+    },
+    "spreadsheet_url": {
+      "type": "string"
+    },
+    "spreadsheet_name": {
+      "type": "string"
+    },
+    "headers_written": {
+      "type": "boolean",
+      "default": false
+    }
+  },
+  "required": [
+    "spreadsheet_id"
+  ]
+}
